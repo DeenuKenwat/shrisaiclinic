@@ -11,8 +11,8 @@ export interface ClinicConfig {
 }
 
 export const CLINIC_CONFIG: ClinicConfig = {
-  whatsappNumber: '919926512255',
-  displayPhone: '+91 99265 12255',
+  whatsappNumber: '9179871914265',
+  displayPhone: '+91 79871 91426',
   instagramUrl: 'https://www.instagram.com/drjitusir?cnvx=b25ibmRmeGw3czl5r',
   instagramHandle: '@drjitusir',
   googleMapsUrl:
